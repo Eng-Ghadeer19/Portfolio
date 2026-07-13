@@ -47,5 +47,4 @@ let input = document.getElementById("input"),
         }
 }
 
-let num = Math.random() * 80;
-console.log(num);
+
